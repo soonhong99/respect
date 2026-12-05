@@ -1,0 +1,21 @@
+{
+  "event": {
+    "n": 400,
+    "logits_equal": 400,
+    "scores_equal": 400,
+    "kv_equal": 400,
+    "first_token_equal": 400,
+    "hidden_equal": 400,
+    "delta_equal": 400
+  },
+  "general": {
+    "n": 600,
+    "logits_equal": 600,
+    "scores_equal": 600,
+    "kv_equal": 600,
+    "first_token_equal": 600,
+    "hidden_equal": 600,
+    "delta_equal": 600
+  },
+  "condition_2a_holds": true
+}

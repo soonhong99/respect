@@ -1,0 +1,20 @@
+{
+  "event": {
+    "n": 400,
+    "kv_len_equal": 400,
+    "raw_decode_kv": 400,
+    "tokens_equal": 400,
+    "val_decode_kv": 400,
+    "zsign_total": 0
+  },
+  "general": {
+    "n": 600,
+    "kv_len_equal": 600,
+    "raw_decode_kv": 600,
+    "tokens_equal": 600,
+    "val_decode_kv": 600,
+    "zsign_total": 0
+  },
+  "all_raw_equal": true,
+  "finished": "2026-12-03 19:27:43"
+}
