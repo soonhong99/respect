@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "counts": {
+    "A1_linear": 252,
+    "A1_rmsnorm": 126,
+    "A2_attention": 2400,
+    "A3_commit": 20,
+    "model_reference": 1,
+    "model_path_logits": 40,
+    "model_path_kv": 40
+  },
+  "unique_recorded_clips": 1,
+  "unique_recorded_frames": 1,
+  "scope": "finite configurations only; final attention BF16 bits, not a universal FP32-accumulator proof; no Flow, safety or speed claim"
+}
